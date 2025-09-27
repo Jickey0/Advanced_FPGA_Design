@@ -1,0 +1,12 @@
+{
+  "name": "FIR_Shift_Label",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "FIR_Shift_Label"
+  },
+  "useSysrootToolchain": false
+}

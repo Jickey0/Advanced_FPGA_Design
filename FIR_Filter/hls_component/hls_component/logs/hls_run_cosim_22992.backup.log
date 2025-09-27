@@ -1,0 +1,149 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component'.
+INFO: [HLS 200-1611] Setting target device to 'xc7a35t-cpg236-2L'
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=fir.cpp' from C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_config.cfg(7)
+INFO: [HLS 200-10] Adding design file 'C:/Users/jackh/Downloads/HLS_Test/hls_component/fir.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=fir_tb.cpp' from C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/jackh/Downloads/HLS_Test/hls_component/fir_tb.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=fir' from C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xc7a35tcpg236-2L' from C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_config.cfg(1)
+INFO: [HLS 200-1465] Applying config ini 'cosim.wave_debug=1' from C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/vitis-comp.json
+INFO: [COSIM 212-47] Using XSIM for RTL simulation.
+INFO: [COSIM 212-14] Instrumenting C test bench ...
+   Build using "C:/Xilinx/2025.1/Vitis/win64/tools/vcxx/libexec/clang++"
+   Compiling fir_tb.cpp_pre.cpp.tb.cpp
+   Compiling apatb_fir.cpp
+   Compiling fir.cpp_pre.cpp.tb.cpp
+   Compiling apatb_fir_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM 212-302] Starting C TB testing ... 
+TEST NUMs 1, in: 1, out: 1
+TEST NUMs 2, in: 0, out: 2
+TEST NUMs 3, in: 0, out: 0
+TEST NUMs 4, in: 0, out: -3
+TEST NUMs 5, in: 0, out: 0
+TEST NUMs 6, in: 0, out: 4
+TEST NUMs 7, in: 0, out: -5
+TEST NUMs 8, in: 0, out: 0
+TEST NUMs 9, in: 5, out: 6
+TEST NUMs 10, in: -3, out: 5
+TEST NUMs 11, in: 7, out: 1
+TEST NUMs 12, in: 10, out: 6
+TEST NUMs 13, in: -2, out: 27
+TEST NUMs 14, in: 0, out: -1
+TEST NUMs 15, in: 4, out: -68
+TEST NUMs 16, in: -5, out: 52
+INFO: [COSIM 212-333] Generating C post check test bench ...
+INFO: [COSIM 212-12] Generating RTL test bench ...
+INFO: [COSIM 212-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM 212-323] Starting verilog simulation. 
+INFO: [COSIM 212-15] Starting XSIM ...
+
+C:\Users\jackh\Downloads\HLS_Test\hls_component\hls_component\hls\sim\verilog>set PATH= 
+
+C:\Users\jackh\Downloads\HLS_Test\hls_component\hls_component\hls\sim\verilog>call C:/Xilinx/2025.1/Vivado/bin/xelab xil_defaultlib.apatb_fir_top xil_defaultlib.glbl -Oenable_linking_all_libraries -prj fir.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm  -L floating_point_v7_1_20 -L floating_point_v7_0_25 --lib "ieee_proposed=./ieee_proposed" -L uvm -relax -i ./svr -i ./axivip -i ./svtb -i ./file_agent -i ./fir_subsystem  -s fir -debug all 
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/2025.1/Vivado/bin/unwrapped/win64.o/xelab.exe xil_defaultlib.apatb_fir_top xil_defaultlib.glbl -Oenable_linking_all_libraries -prj fir.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_1_20 -L floating_point_v7_0_25 --lib ieee_proposed=./ieee_proposed -L uvm -relax -i ./svr -i ./axivip -i ./svtb -i ./file_agent -i ./fir_subsystem -s fir -debug all 
+Multi-threading is on. Using 10 slave threads.
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/fir.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_fir_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/fir.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/fir_fir_Pipeline_VITIS_LOOP_18_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_fir_Pipeline_VITIS_LOOP_18_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/fir_fir_Pipeline_VITIS_LOOP_24_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_fir_Pipeline_VITIS_LOOP_24_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/fir_fir_Pipeline_VITIS_LOOP_24_2_fir_int_int_c_ROM_AUTO_1R.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_fir_Pipeline_VITIS_LOOP_24_2_fir_int_int_c_ROM_AUTO_1R
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/fir_flow_control_loop_pipe_sequential_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_flow_control_loop_pipe_sequential_init
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/fir_mul_5s_32s_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_mul_5s_32s_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/fir_shift_reg_RAM_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fir_shift_reg_RAM_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/file_agent/file_agent_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/svr/svr_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/svr/svr_if.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/fir_subsystem/fir_subsystem_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/svtb/misc_interface.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jackh/Downloads/HLS_Test/hls_component/hls_component/hls/sim/verilog/svtb/sv_module_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sv_module_top
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "/proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 4356. Module uvm_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 4356. Module uvm_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4468] File : /proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv, Line : 25994, RANDC variable size more than 8 bits. This will be treated as a RAND variable instead.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.$unit_sv_module_top_sv
+Compiling package uvm.uvm_pkg
+Compiling package std.std
+Compiling package xil_defaultlib.svr_pkg
+Compiling package xil_defaultlib.file_agent_pkg
+Compiling package xil_defaultlib.fir_subsystem_pkg
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.fir_shift_reg_RAM_AUTO_1R1W
+Compiling module xil_defaultlib.fir_flow_control_loop_pipe_seque...
+Compiling module xil_defaultlib.fir_fir_Pipeline_VITIS_LOOP_18_1
+Compiling module xil_defaultlib.fir_fir_Pipeline_VITIS_LOOP_24_2...
+Compiling module xil_defaultlib.fir_mul_5s_32s_32_1_1(NUM_STAGE=...
+Compiling module xil_defaultlib.fir_fir_Pipeline_VITIS_LOOP_24_2
+Compiling module xil_defaultlib.fir
+Compiling module xil_defaultlib.misc_interface_default
+Compiling module xil_defaultlib.svr_if_default
+Compiling module xil_defaultlib.sv_module_top
+Compiling module xil_defaultlib.nodf_module_intf_default
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_fir_top
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot fir
+
+****** xsim v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Mon Sep 22 19:15:02 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+start_gui
+INFO: [Common 17-206] Exiting xsim at Mon Sep 22 19:36:48 2025...
+INFO: [COSIM 212-316] Starting C post checking ...
+TEST NUMs 1, in: 1, out: 1
+TEST NUMs 2, in: 0, out: 2
+TEST NUMs 3, in: 0, out: 0
+TEST NUMs 4, in: 0, out: -3
+TEST NUMs 5, in: 0, out: 0
+TEST NUMs 6, in: 0, out: 4
+TEST NUMs 7, in: 0, out: -5
+TEST NUMs 8, in: 0, out: 0
+TEST NUMs 9, in: 5, out: 6
+TEST NUMs 10, in: -3, out: 5
+TEST NUMs 11, in: 7, out: 1
+TEST NUMs 12, in: 10, out: 6
+TEST NUMs 13, in: -2, out: 27
+TEST NUMs 14, in: 0, out: -1
+TEST NUMs 15, in: 4, out: -68
+TEST NUMs 16, in: -5, out: 52
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 2 seconds. Total elapsed time: 1374.42 seconds; peak allocated memory: 213.875 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 22m 59s

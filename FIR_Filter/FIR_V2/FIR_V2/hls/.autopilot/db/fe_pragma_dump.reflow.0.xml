@@ -1,0 +1,4 @@
+<pragmas>
+<pragma file="fir.cpp" line="26" pragmaType="unroll" parentfunction="fir" factor="-1" skip_exit_check="0"/>
+<pragma file="fir.cpp" line="19" pragmaType="unroll" parentfunction="fir" factor="-1" skip_exit_check="0"/>
+</pragmas>

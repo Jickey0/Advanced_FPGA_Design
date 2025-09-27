@@ -1,0 +1,25 @@
+09/27/25 13:46:43: Running xcd server. This server was built by gradle.
+09/27/25 13:46:43: Server was asked to start on port: '59609'
+09/27/25 13:46:43: Server is using token UUID: 'aed11e21-6474-4e74-9b49-0358baa9083d'
+09/27/25 13:46:43: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+09/27/25 13:46:43: Attempting to start server on port '59609'
+09/27/25 13:46:43: Running Dispatch Server
+09/27/25 13:46:43: Version 2.2.0
+09/27/25 13:46:45: Dispatch Server: Accepted socket connection from client
+09/27/25 13:46:45: Starting Socket connection
+09/27/25 13:46:45: EXCHANGE_TOKEN received, server token: aed11e21-6474-4e74-9b49-0358baa9083d, passed token: aed11e21-6474-4e74-9b49-0358baa9083d
+09/27/25 13:46:46: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+09/27/25 13:46:46: SESSION_MGR: creating session with session uuid: 'b5d2195a-91fa-44d6-af2a-2757934f2927' and name 'v++_compile_FIR_IF_ELSE'
+09/27/25 13:46:46: KERNEL_SVC: creating session with uuid: 'b5d2195a-91fa-44d6-af2a-2757934f2927' and name 'v++_compile_FIR_IF_ELSE'
+09/27/25 13:46:46: GUIDANCE_SMGR: creating guidance session with uuid: 'b5d2195a-91fa-44d6-af2a-2757934f2927' and name 'v++_compile_FIR_IF_ELSE'
+09/27/25 13:46:46: SYSTEM_DIAGRAM: creating session with uuid: 'b5d2195a-91fa-44d6-af2a-2757934f2927' and name 'v++_compile_FIR_IF_ELSE'
+09/27/25 13:46:49: Dispatch Server: Accepted socket connection from client
+09/27/25 13:46:49: Starting Socket connection
+09/27/25 13:47:12: SESSION_MGR: closing session for UUID 'b5d2195a-91fa-44d6-af2a-2757934f2927' with name 'v++_compile_FIR_IF_ELSE'
+09/27/25 13:47:12: KERNEL_SVC: closing session for UUID 'b5d2195a-91fa-44d6-af2a-2757934f2927' with name 'v++_compile_FIR_IF_ELSE'
+09/27/25 13:47:12: GUIDANCE_SMGR: closing session for UUID 'b5d2195a-91fa-44d6-af2a-2757934f2927' with name 'v++_compile_FIR_IF_ELSE'
+09/27/25 13:47:12: SYSTEM_DIAGRAM: closing session for UUID 'b5d2195a-91fa-44d6-af2a-2757934f2927' with name 'v++_compile_FIR_IF_ELSE'
+09/27/25 13:47:12: STOP_SERVER received, server token: aed11e21-6474-4e74-9b49-0358baa9083d, passed token: aed11e21-6474-4e74-9b49-0358baa9083d
+09/27/25 13:47:12: Socket received request to stop server.
+09/27/25 13:47:12: Dispatch Server: do_await_stop
+09/27/25 13:47:12: SERVER: destructor for server bound to port 59609

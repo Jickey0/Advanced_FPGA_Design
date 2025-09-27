@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/Users\\jackh\\Downloads\\HLS_Test\\FIR_V2\\FIR_V2\\FIR_V2.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "09/27/25 13:32:14",
+ "timestampMillis": "1758994334536",
+ "buildStep": {
+  "cmdId": "355d476b-bb6c-44ef-a8f5-d0e8dab6aed5",
+  "name": "vitis-run",
+  "logFile": "C:/Users\\jackh\\Downloads\\HLS_Test\\FIR_V2\\FIR_V2\\logs\\FIR_V2.steps.log",
+  "commandLine": "C:/Xilinx/2025.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\Users\\jackh\\Downloads\\HLS_Test\\FIR_V2\\hls_config.cfg --work_dir FIR_V2 ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "C:\\Users\\jackh\\Downloads\\HLS_Test\\FIR_V2\\hls_config.cfg",
+   "--work_dir",
+   "FIR_V2"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\jackh\\Downloads\\HLS_Test\\FIR_V2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "09/27/25 13:32:14",
+ "timestampMillis": "1758994334537",
+ "status": {
+  "cmdId": "355d476b-bb6c-44ef-a8f5-d0e8dab6aed5",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "09/27/25 13:32:18",
+ "timestampMillis": "1758994338407",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "fir",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Users\\jackh\\Downloads\\HLS_Test\\FIR_V2\\fir.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "09/27/25 13:32:18",
+ "timestampMillis": "1758994338408",
+ "buildStep": {
+  "cmdId": "1b5816e8-3807-482f-95a4-dca78ded93bf",
+  "name": "",
+  "logFile": "C:/Users\\jackh\\Downloads\\HLS_Test\\FIR_V2\\FIR_V2\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\jackh\\Downloads\\HLS_Test\\FIR_V2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "09/27/25 13:32:18",
+ "timestampMillis": "1758994338409",
+ "status": {
+  "cmdId": "1b5816e8-3807-482f-95a4-dca78ded93bf",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "09/27/25 13:32:21",
+ "timestampMillis": "1758994341813",
+ "status": {
+  "cmdId": "1b5816e8-3807-482f-95a4-dca78ded93bf",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "09/27/25 13:32:21",
+ "timestampMillis": "1758994341917",
+ "status": {
+  "cmdId": "355d476b-bb6c-44ef-a8f5-d0e8dab6aed5",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "09/27/25 13:32:21",
+ "timestampMillis": "1758994341918",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "09/27/25 13:32:21",
+ "timestampMillis": "1758994341918",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

@@ -1,0 +1,30 @@
+C:\Users\jackh\Downloads\HLS_Test\FIR_V2\FIR_V2\hls\.autopilot\db\fir.pp.0.cpp:2255:5: warning: Added loop label VITIS_LOOP_676_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_676_1: 
+C:\Users\jackh\Downloads\HLS_Test\FIR_V2\FIR_V2\hls\.autopilot\db\fir.pp.0.cpp:2255:5: note: FIX-IT applied suggested code changes
+C:\Users\jackh\Downloads\HLS_Test\FIR_V2\FIR_V2\hls\.autopilot\db\fir.pp.0.cpp:2269:5: warning: Added loop label VITIS_LOOP_690_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_690_1: 
+C:\Users\jackh\Downloads\HLS_Test\FIR_V2\FIR_V2\hls\.autopilot\db\fir.pp.0.cpp:2269:5: note: FIX-IT applied suggested code changes
+C:\Users\jackh\Downloads\HLS_Test\FIR_V2\FIR_V2\hls\.autopilot\db\fir.pp.0.cpp:2283:5: warning: Added loop label VITIS_LOOP_704_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_704_1: 
+C:\Users\jackh\Downloads\HLS_Test\FIR_V2\FIR_V2\hls\.autopilot\db\fir.pp.0.cpp:2283:5: note: FIX-IT applied suggested code changes
+C:\Users\jackh\Downloads\HLS_Test\FIR_V2\FIR_V2\hls\.autopilot\db\fir.pp.0.cpp:4251:7: warning: Added loop label VITIS_LOOP_1248_1:   [xilinx-label-all-loops]
+      for (i = 0; i < __N - 1; ++i) {
+      ^~~
+      VITIS_LOOP_1248_1: 
+C:\Users\jackh\Downloads\HLS_Test\FIR_V2\FIR_V2\hls\.autopilot\db\fir.pp.0.cpp:4251:7: note: FIX-IT applied suggested code changes
+C:\Users\jackh\Downloads\HLS_Test\FIR_V2\FIR_V2\hls\.autopilot\db\fir.pp.0.cpp:6223:5: warning: Added loop label VITIS_LOOP_18_1:   [xilinx-label-all-loops]
+    for (i = 16 - 1; i > 0; i--) {
+    ^~~
+    VITIS_LOOP_18_1: 
+C:\Users\jackh\Downloads\HLS_Test\FIR_V2\FIR_V2\hls\.autopilot\db\fir.pp.0.cpp:6223:5: note: FIX-IT applied suggested code changes
+C:\Users\jackh\Downloads\HLS_Test\FIR_V2\FIR_V2\hls\.autopilot\db\fir.pp.0.cpp:6230:5: warning: Added loop label VITIS_LOOP_25_2:   [xilinx-label-all-loops]
+    for (i = 0; i < 16; i++) {
+    ^~~
+    VITIS_LOOP_25_2: 
+C:\Users\jackh\Downloads\HLS_Test\FIR_V2\FIR_V2\hls\.autopilot\db\fir.pp.0.cpp:6230:5: note: FIX-IT applied suggested code changes

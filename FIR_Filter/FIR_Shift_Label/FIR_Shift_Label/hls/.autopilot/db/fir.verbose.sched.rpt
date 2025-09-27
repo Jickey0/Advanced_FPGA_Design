@@ -1,0 +1,212 @@
+
+
+================================================================
+== Vitis HLS Report for 'fir'
+================================================================
+* Date:           Sat Sep 27 14:03:04 2025
+
+* Version:        2025.1 (Build 6135595 on May 21 2025)
+* Project:        FIR_Shift_Label
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: artix7
+* Target device:  xc7a35t-cpg236-2L
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  5.00 ns|  3.760 ns|     1.35 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
+    |   min   |   max   |    min    |    max    | min | max |   Type  |
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |        5|        5|  25.000 ns|  25.000 ns|    6|    6|       no|
+    +---------+---------+-----------+-----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 1
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 6
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 3.76>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%fir_ap_int_12_ap_int_12_shift_reg_5 = load i12 %p_ZZ3firP6ap_intILi12EES0_E9shift_reg_11" [fir.cpp:26]   --->   Operation 7 'load' 'fir_ap_int_12_ap_int_12_shift_reg_5' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%p_ZZ3firP6ap_intILi12EES0_E9shift_reg_10_load = load i12 %p_ZZ3firP6ap_intILi12EES0_E9shift_reg_10" [fir.cpp:26]   --->   Operation 8 'load' 'p_ZZ3firP6ap_intILi12EES0_E9shift_reg_10_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%fir_ap_int_12_ap_int_12_shift_reg_9_load = load i12 %fir_ap_int_12_ap_int_12_shift_reg_9" [fir.cpp:26]   --->   Operation 9 'load' 'fir_ap_int_12_ap_int_12_shift_reg_9_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%fir_ap_int_12_ap_int_12_shift_reg_3_load = load i12 %fir_ap_int_12_ap_int_12_shift_reg_3" [fir.cpp:26]   --->   Operation 10 'load' 'fir_ap_int_12_ap_int_12_shift_reg_3_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%fir_ap_int_12_ap_int_12_shift_reg_2_load = load i12 %fir_ap_int_12_ap_int_12_shift_reg_2" [fir.cpp:26]   --->   Operation 11 'load' 'fir_ap_int_12_ap_int_12_shift_reg_2_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%fir_ap_int_12_ap_int_12_shift_reg_1_load = load i12 %fir_ap_int_12_ap_int_12_shift_reg_1" [fir.cpp:26]   --->   Operation 12 'load' 'fir_ap_int_12_ap_int_12_shift_reg_1_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%store_ln26 = store i12 %p_ZZ3firP6ap_intILi12EES0_E9shift_reg_10_load, i12 %p_ZZ3firP6ap_intILi12EES0_E9shift_reg_11" [fir.cpp:26]   --->   Operation 13 'store' 'store_ln26' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%store_ln26 = store i12 %fir_ap_int_12_ap_int_12_shift_reg_9_load, i12 %p_ZZ3firP6ap_intILi12EES0_E9shift_reg_10" [fir.cpp:26]   --->   Operation 14 'store' 'store_ln26' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%store_ln26 = store i12 %fir_ap_int_12_ap_int_12_shift_reg_2_load, i12 %fir_ap_int_12_ap_int_12_shift_reg_3" [fir.cpp:26]   --->   Operation 15 'store' 'store_ln26' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%store_ln26 = store i12 %fir_ap_int_12_ap_int_12_shift_reg_1_load, i12 %fir_ap_int_12_ap_int_12_shift_reg_2" [fir.cpp:26]   --->   Operation 16 'store' 'store_ln26' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (2.38ns) (grouped into DSP with root node add_ln34_2)   --->   "%tmp6 = add i12 %fir_ap_int_12_ap_int_12_shift_reg_2_load, i12 %p_ZZ3firP6ap_intILi12EES0_E9shift_reg_10_load" [fir.cpp:26]   --->   Operation 17 'add' 'tmp6' <Predicate = true> <Delay = 2.38> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 1.82> <IPBlock> <Opcode : 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_1 : Operation 18 [3/3] (1.38ns) (grouped into DSP with root node add_ln34_2)   --->   "%tmp7 = mul i12 %tmp6, i12 4093" [fir.cpp:26]   --->   Operation 18 'mul' 'tmp7' <Predicate = true> <Delay = 1.38> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 1.82> <IPBlock> <Opcode : 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+
+State 2 <SV = 1> <Delay = 1.38>
+ST_2 : Operation 19 [2/3] (1.38ns) (grouped into DSP with root node add_ln34_2)   --->   "%tmp7 = mul i12 %tmp6, i12 4093" [fir.cpp:26]   --->   Operation 19 'mul' 'tmp7' <Predicate = true> <Delay = 1.38> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 1.82> <IPBlock> <Opcode : 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+
+State 3 <SV = 2> <Delay = 3.52>
+ST_3 : Operation 20 [1/1] (0.00ns)   --->   "%fir_ap_int_12_ap_int_12_shift_reg_8_load = load i12 %fir_ap_int_12_ap_int_12_shift_reg_8" [fir.cpp:26]   --->   Operation 20 'load' 'fir_ap_int_12_ap_int_12_shift_reg_8_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 21 [1/1] (0.00ns)   --->   "%trunc_ln26 = trunc i12 %fir_ap_int_12_ap_int_12_shift_reg_8_load" [fir.cpp:26]   --->   Operation 21 'trunc' 'trunc_ln26' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 22 [1/1] (0.00ns)   --->   "%fir_ap_int_12_ap_int_12_shift_reg_load = load i12 %fir_ap_int_12_ap_int_12_shift_reg" [fir.cpp:26]   --->   Operation 22 'load' 'fir_ap_int_12_ap_int_12_shift_reg_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 23 [1/1] (0.00ns)   --->   "%trunc_ln26_1 = trunc i12 %fir_ap_int_12_ap_int_12_shift_reg_load" [fir.cpp:26]   --->   Operation 23 'trunc' 'trunc_ln26_1' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 24 [1/1] (0.00ns)   --->   "%store_ln26 = store i12 %fir_ap_int_12_ap_int_12_shift_reg_8_load, i12 %fir_ap_int_12_ap_int_12_shift_reg_9" [fir.cpp:26]   --->   Operation 24 'store' 'store_ln26' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 25 [1/1] (0.00ns)   --->   "%store_ln26 = store i12 %fir_ap_int_12_ap_int_12_shift_reg_load, i12 %fir_ap_int_12_ap_int_12_shift_reg_1" [fir.cpp:26]   --->   Operation 25 'store' 'store_ln26' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 26 [1/1] (1.76ns)   --->   "%tmp3 = sub i11 %trunc_ln26_1, i11 %trunc_ln26" [fir.cpp:26]   --->   Operation 26 'sub' 'tmp3' <Predicate = true> <Delay = 1.76> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.76> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 27 [1/1] (0.00ns)   --->   "%tmp5 = bitconcatenate i12 @_ssdm_op_BitConcatenate.i12.i11.i1, i11 %tmp3, i1 0" [fir.cpp:26]   --->   Operation 27 'bitconcatenate' 'tmp5' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 28 [1/3] (0.00ns) (grouped into DSP with root node add_ln34_2)   --->   "%tmp7 = mul i12 %tmp6, i12 4093" [fir.cpp:26]   --->   Operation 28 'mul' 'tmp7' <Predicate = true> <Delay = 0.00> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 1.82> <IPBlock> <Opcode : 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_3 : Operation 29 [2/2] (1.76ns) (root node of the DSP)   --->   "%add_ln34_2 = add i12 %tmp7, i12 %tmp5" [fir.cpp:34]   --->   Operation 29 'add' 'add_ln34_2' <Predicate = true> <Delay = 1.76> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 1.82> <IPBlock> <Opcode : 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+
+State 4 <SV = 3> <Delay = 3.55>
+ST_4 : Operation 30 [1/1] (0.00ns)   --->   "%fir_ap_int_12_ap_int_12_shift_reg = load i12 %p_ZZ3firP6ap_intILi12EES0_E9shift_reg_13" [fir.cpp:26]   --->   Operation 30 'load' 'fir_ap_int_12_ap_int_12_shift_reg' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 31 [1/1] (0.00ns)   --->   "%fir_ap_int_12_ap_int_12_shift_reg_4 = load i12 %p_ZZ3firP6ap_intILi12EES0_E9shift_reg_12" [fir.cpp:26]   --->   Operation 31 'load' 'fir_ap_int_12_ap_int_12_shift_reg_4' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 32 [1/1] (0.00ns)   --->   "%fir_ap_int_12_ap_int_12_shift_reg_5_load = load i12 %fir_ap_int_12_ap_int_12_shift_reg_5" [fir.cpp:26]   --->   Operation 32 'load' 'fir_ap_int_12_ap_int_12_shift_reg_5_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 33 [1/1] (0.00ns)   --->   "%fir_ap_int_12_ap_int_12_shift_reg_4_load = load i12 %fir_ap_int_12_ap_int_12_shift_reg_4" [fir.cpp:26]   --->   Operation 33 'load' 'fir_ap_int_12_ap_int_12_shift_reg_4_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 34 [1/1] (0.00ns)   --->   "%store_ln26 = store i12 %fir_ap_int_12_ap_int_12_shift_reg_4, i12 %p_ZZ3firP6ap_intILi12EES0_E9shift_reg_13" [fir.cpp:26]   --->   Operation 34 'store' 'store_ln26' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 35 [1/1] (0.00ns)   --->   "%store_ln26 = store i12 %fir_ap_int_12_ap_int_12_shift_reg_5, i12 %p_ZZ3firP6ap_intILi12EES0_E9shift_reg_12" [fir.cpp:26]   --->   Operation 35 'store' 'store_ln26' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 36 [1/1] (0.00ns)   --->   "%store_ln26 = store i12 %fir_ap_int_12_ap_int_12_shift_reg_4_load, i12 %fir_ap_int_12_ap_int_12_shift_reg_5" [fir.cpp:26]   --->   Operation 36 'store' 'store_ln26' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 37 [1/1] (0.00ns)   --->   "%store_ln26 = store i12 %fir_ap_int_12_ap_int_12_shift_reg_3_load, i12 %fir_ap_int_12_ap_int_12_shift_reg_4" [fir.cpp:26]   --->   Operation 37 'store' 'store_ln26' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 38 [1/1] (0.00ns)   --->   "%empty = trunc i12 %fir_ap_int_12_ap_int_12_shift_reg_4" [fir.cpp:26]   --->   Operation 38 'trunc' 'empty' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 39 [1/1] (0.00ns)   --->   "%empty_6 = trunc i12 %fir_ap_int_12_ap_int_12_shift_reg_4_load" [fir.cpp:26]   --->   Operation 39 'trunc' 'empty_6' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 40 [1/1] (1.74ns)   --->   "%tmp81 = add i10 %empty_6, i10 %empty" [fir.cpp:26]   --->   Operation 40 'add' 'tmp81' <Predicate = true> <Delay = 1.74> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.74> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 41 [1/1] (1.77ns)   --->   "%tmp10 = add i12 %fir_ap_int_12_ap_int_12_shift_reg_5_load, i12 %fir_ap_int_12_ap_int_12_shift_reg" [fir.cpp:26]   --->   Operation 41 'add' 'tmp10' <Predicate = true> <Delay = 1.77> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.77> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 42 [1/1] (0.00ns) (grouped into LUT with out node p_neg)   --->   "%empty_7 = shl i12 %tmp10, i12 2" [fir.cpp:26]   --->   Operation 42 'shl' 'empty_7' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 43 [1/1] (1.77ns) (out node of the LUT)   --->   "%p_neg = sub i12 0, i12 %empty_7" [fir.cpp:26]   --->   Operation 43 'sub' 'p_neg' <Predicate = true> <Delay = 1.77> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.77> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 44 [1/2] (1.76ns) (root node of the DSP)   --->   "%add_ln34_2 = add i12 %tmp7, i12 %tmp5" [fir.cpp:34]   --->   Operation 44 'add' 'add_ln34_2' <Predicate = true> <Delay = 1.76> <CoreInst = "DSP48">   --->   Core 116 'DSP48' <Latency = 3> <II = 1> <Delay = 1.82> <IPBlock> <Opcode : 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+
+State 5 <SV = 4> <Delay = 3.16>
+ST_5 : Operation 45 [1/1] (0.00ns)   --->   "%in_r_read = read i12 @_ssdm_op_Read.ap_auto.i12, i12 %in_r" [fir.cpp:9]   --->   Operation 45 'read' 'in_r_read' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 46 [1/1] (0.00ns)   --->   "%store_ln28 = store i12 %in_r_read, i12 %fir_ap_int_12_ap_int_12_shift_reg" [fir.cpp:28]   --->   Operation 46 'store' 'store_ln28' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 47 [1/1] (0.00ns)   --->   "%tmp9 = bitconcatenate i12 @_ssdm_op_BitConcatenate.i12.i10.i2, i10 %tmp81, i2 0" [fir.cpp:26]   --->   Operation 47 'bitconcatenate' 'tmp9' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 48 [1/1] (0.00ns) (grouped into TernaryAdder)   --->   "%tmp11 = sub i12 %p_neg, i12 %tmp10" [fir.cpp:26]   --->   Operation 48 'sub' 'tmp11' <Predicate = true> <Delay = 0.00> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.58> <IPBlock> <Opcode : 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_5 : Operation 49 [1/1] (3.16ns) (root node of TernaryAdder)   --->   "%add_ln34 = add i12 %tmp11, i12 %in_r_read" [fir.cpp:34]   --->   Operation 49 'add' 'add_ln34' <Predicate = true> <Delay = 3.16> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.58> <IPBlock> <Opcode : 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_5 : Operation 50 [1/1] (1.77ns)   --->   "%add_ln34_3 = add i12 %add_ln34_2, i12 %tmp9" [fir.cpp:34]   --->   Operation 50 'add' 'add_ln34_3' <Predicate = true> <Delay = 1.77> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.77> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+
+State 6 <SV = 5> <Delay = 3.16>
+ST_6 : Operation 51 [1/1] (0.00ns)   --->   "%spectopmodule_ln9 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_1" [fir.cpp:9]   --->   Operation 51 'spectopmodule' 'spectopmodule_ln9' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 52 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i12 %out_r"   --->   Operation 52 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 53 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i12 %out_r, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0"   --->   Operation 53 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 54 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i12 %in_r"   --->   Operation 54 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 55 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i12 %in_r, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0"   --->   Operation 55 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 56 [1/1] (0.00ns)   --->   "%fir_ap_int_12_ap_int_12_shift_reg_7_load = load i12 %fir_ap_int_12_ap_int_12_shift_reg_7" [fir.cpp:26]   --->   Operation 56 'load' 'fir_ap_int_12_ap_int_12_shift_reg_7_load' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 57 [1/1] (0.00ns)   --->   "%fir_ap_int_12_ap_int_12_shift_reg_6_load = load i12 %fir_ap_int_12_ap_int_12_shift_reg_6" [fir.cpp:26]   --->   Operation 57 'load' 'fir_ap_int_12_ap_int_12_shift_reg_6_load' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 58 [1/1] (0.00ns)   --->   "%store_ln26 = store i12 %fir_ap_int_12_ap_int_12_shift_reg_7_load, i12 %fir_ap_int_12_ap_int_12_shift_reg_8" [fir.cpp:26]   --->   Operation 58 'store' 'store_ln26' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 59 [1/1] (0.00ns)   --->   "%store_ln26 = store i12 %fir_ap_int_12_ap_int_12_shift_reg_6_load, i12 %fir_ap_int_12_ap_int_12_shift_reg_7" [fir.cpp:26]   --->   Operation 59 'store' 'store_ln26' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 60 [1/1] (0.00ns)   --->   "%store_ln26 = store i12 %fir_ap_int_12_ap_int_12_shift_reg_5_load, i12 %fir_ap_int_12_ap_int_12_shift_reg_6" [fir.cpp:26]   --->   Operation 60 'store' 'store_ln26' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 61 [1/1] (0.00ns) (grouped into TernaryAdder)   --->   "%add_ln34_1 = add i12 %add_ln34, i12 %fir_ap_int_12_ap_int_12_shift_reg_7_load" [fir.cpp:34]   --->   Operation 61 'add' 'add_ln34_1' <Predicate = true> <Delay = 0.00> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.58> <IPBlock> <Opcode : 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_6 : Operation 62 [1/1] (3.16ns) (root node of TernaryAdder)   --->   "%add_ln34_4 = add i12 %add_ln34_3, i12 %add_ln34_1" [fir.cpp:34]   --->   Operation 62 'add' 'add_ln34_4' <Predicate = true> <Delay = 3.16> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.58> <IPBlock> <Opcode : 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_6 : Operation 63 [1/1] (0.00ns)   --->   "%write_ln37 = write void @_ssdm_op_Write.ap_auto.i12P0A, i12 %out_r, i12 %add_ln34_4" [fir.cpp:37]   --->   Operation 63 'write' 'write_ln37' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 64 [1/1] (0.00ns)   --->   "%ret_ln38 = ret" [fir.cpp:38]   --->   Operation 64 'ret' 'ret_ln38' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 5.000ns, clock uncertainty: 1.350ns.
+
+ <State 1>: 3.760ns
+The critical path consists of the following:
+	'load' operation 12 bit ('p_ZZ3firP6ap_intILi12EES0_E9shift_reg_10_load', fir.cpp:26) on static variable 'p_ZZ3firP6ap_intILi12EES0_E9shift_reg_10' [26]  (0.000 ns)
+	'add' operation 12 bit of DSP[67] ('tmp6', fir.cpp:26) [55]  (2.380 ns)
+	'mul' operation 12 bit of DSP[67] ('tmp7', fir.cpp:26) [56]  (1.380 ns)
+
+ <State 2>: 1.380ns
+The critical path consists of the following:
+	'mul' operation 12 bit of DSP[67] ('tmp7', fir.cpp:26) [56]  (1.380 ns)
+
+ <State 3>: 3.524ns
+The critical path consists of the following:
+	'load' operation 12 bit ('fir_ap_int_12_ap_int_12_shift_reg_8_load', fir.cpp:26) on static variable 'fir_ap_int_12_ap_int_12_shift_reg_8' [28]  (0.000 ns)
+	'sub' operation 11 bit ('tmp3', fir.cpp:26) [53]  (1.764 ns)
+	'add' operation 12 bit of DSP[67] ('add_ln34_2', fir.cpp:34) [67]  (1.760 ns)
+
+ <State 4>: 3.559ns
+The critical path consists of the following:
+	'load' operation 12 bit ('fir_ap_int_12_ap_int_12_shift_reg', fir.cpp:26) on static variable 'p_ZZ3firP6ap_intILi12EES0_E9shift_reg_13' [23]  (0.000 ns)
+	'add' operation 12 bit ('tmp10', fir.cpp:26) [61]  (1.780 ns)
+	'shl' operation 12 bit ('empty_7', fir.cpp:26) [62]  (0.000 ns)
+	'sub' operation 12 bit ('p_neg', fir.cpp:26) [63]  (1.780 ns)
+
+ <State 5>: 3.170ns
+The critical path consists of the following:
+	wire read operation ('in_r_read', fir.cpp:9) on port 'in_r' (fir.cpp:9) [22]  (0.000 ns)
+	'add' operation 12 bit ('add_ln34', fir.cpp:34) [65]  (3.170 ns)
+
+ <State 6>: 3.170ns
+The critical path consists of the following:
+	'load' operation 12 bit ('fir_ap_int_12_ap_int_12_shift_reg_7_load', fir.cpp:26) on static variable 'fir_ap_int_12_ap_int_12_shift_reg_7' [30]  (0.000 ns)
+	'add' operation 12 bit ('add_ln34_1', fir.cpp:34) [66]  (0.000 ns)
+	'add' operation 12 bit ('add_ln34_4', fir.cpp:34) [69]  (3.170 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

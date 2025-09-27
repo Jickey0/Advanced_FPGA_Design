@@ -1,0 +1,12 @@
+{
+  "name": "FIR_IF_ELSE",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "FIR_IF_ELSE"
+  },
+  "useSysrootToolchain": false
+}

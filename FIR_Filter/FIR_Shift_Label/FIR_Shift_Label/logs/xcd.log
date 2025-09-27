@@ -1,0 +1,50 @@
+09/27/25 13:57:22: Running xcd server. This server was built by gradle.
+09/27/25 13:57:22: Server was asked to start on port: '59792'
+09/27/25 13:57:22: Server is using token UUID: '2411a663-2964-4d7d-af9f-72a0dc382855'
+09/27/25 13:57:22: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+09/27/25 13:57:22: Attempting to start server on port '59792'
+09/27/25 13:57:22: Running Dispatch Server
+09/27/25 13:57:22: Version 2.2.0
+09/27/25 13:57:24: Dispatch Server: Accepted socket connection from client
+09/27/25 13:57:24: Starting Socket connection
+09/27/25 13:57:24: EXCHANGE_TOKEN received, server token: 2411a663-2964-4d7d-af9f-72a0dc382855, passed token: 2411a663-2964-4d7d-af9f-72a0dc382855
+09/27/25 13:57:25: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+09/27/25 13:57:25: SESSION_MGR: creating session with session uuid: '6a8d5fbe-e11b-47d9-98df-929746b4b6af' and name 'v++_compile_FIR_Shift_Label'
+09/27/25 13:57:25: KERNEL_SVC: creating session with uuid: '6a8d5fbe-e11b-47d9-98df-929746b4b6af' and name 'v++_compile_FIR_Shift_Label'
+09/27/25 13:57:25: GUIDANCE_SMGR: creating guidance session with uuid: '6a8d5fbe-e11b-47d9-98df-929746b4b6af' and name 'v++_compile_FIR_Shift_Label'
+09/27/25 13:57:25: SYSTEM_DIAGRAM: creating session with uuid: '6a8d5fbe-e11b-47d9-98df-929746b4b6af' and name 'v++_compile_FIR_Shift_Label'
+09/27/25 13:57:28: Dispatch Server: Accepted socket connection from client
+09/27/25 13:57:28: Starting Socket connection
+09/27/25 13:57:51: SESSION_MGR: closing session for UUID '6a8d5fbe-e11b-47d9-98df-929746b4b6af' with name 'v++_compile_FIR_Shift_Label'
+09/27/25 13:57:51: KERNEL_SVC: closing session for UUID '6a8d5fbe-e11b-47d9-98df-929746b4b6af' with name 'v++_compile_FIR_Shift_Label'
+09/27/25 13:57:51: GUIDANCE_SMGR: closing session for UUID '6a8d5fbe-e11b-47d9-98df-929746b4b6af' with name 'v++_compile_FIR_Shift_Label'
+09/27/25 13:57:51: SYSTEM_DIAGRAM: closing session for UUID '6a8d5fbe-e11b-47d9-98df-929746b4b6af' with name 'v++_compile_FIR_Shift_Label'
+09/27/25 13:57:51: STOP_SERVER received, server token: 2411a663-2964-4d7d-af9f-72a0dc382855, passed token: 2411a663-2964-4d7d-af9f-72a0dc382855
+09/27/25 13:57:51: Socket received request to stop server.
+09/27/25 13:57:51: Dispatch Server: do_await_stop
+09/27/25 13:57:51: SERVER: destructor for server bound to port 59792
+09/27/25 14:02:46: Running xcd server. This server was built by gradle.
+09/27/25 14:02:46: Server was asked to start on port: '59915'
+09/27/25 14:02:46: Server is using token UUID: '957a6311-3ec5-43b0-a993-b1613cb4edc5'
+09/27/25 14:02:46: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+09/27/25 14:02:46: Attempting to start server on port '59915'
+09/27/25 14:02:46: Running Dispatch Server
+09/27/25 14:02:46: Version 2.2.0
+09/27/25 14:02:49: Dispatch Server: Accepted socket connection from client
+09/27/25 14:02:49: Starting Socket connection
+09/27/25 14:02:49: EXCHANGE_TOKEN received, server token: 957a6311-3ec5-43b0-a993-b1613cb4edc5, passed token: 957a6311-3ec5-43b0-a993-b1613cb4edc5
+09/27/25 14:02:49: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+09/27/25 14:02:49: SESSION_MGR: creating session with session uuid: 'c3716dc4-6a03-4984-b645-74522ac6dcf7' and name 'v++_compile_FIR_Shift_Label'
+09/27/25 14:02:49: KERNEL_SVC: creating session with uuid: 'c3716dc4-6a03-4984-b645-74522ac6dcf7' and name 'v++_compile_FIR_Shift_Label'
+09/27/25 14:02:49: GUIDANCE_SMGR: creating guidance session with uuid: 'c3716dc4-6a03-4984-b645-74522ac6dcf7' and name 'v++_compile_FIR_Shift_Label'
+09/27/25 14:02:49: SYSTEM_DIAGRAM: creating session with uuid: 'c3716dc4-6a03-4984-b645-74522ac6dcf7' and name 'v++_compile_FIR_Shift_Label'
+09/27/25 14:02:52: Dispatch Server: Accepted socket connection from client
+09/27/25 14:02:52: Starting Socket connection
+09/27/25 14:03:15: SESSION_MGR: closing session for UUID 'c3716dc4-6a03-4984-b645-74522ac6dcf7' with name 'v++_compile_FIR_Shift_Label'
+09/27/25 14:03:15: KERNEL_SVC: closing session for UUID 'c3716dc4-6a03-4984-b645-74522ac6dcf7' with name 'v++_compile_FIR_Shift_Label'
+09/27/25 14:03:15: GUIDANCE_SMGR: closing session for UUID 'c3716dc4-6a03-4984-b645-74522ac6dcf7' with name 'v++_compile_FIR_Shift_Label'
+09/27/25 14:03:15: SYSTEM_DIAGRAM: closing session for UUID 'c3716dc4-6a03-4984-b645-74522ac6dcf7' with name 'v++_compile_FIR_Shift_Label'
+09/27/25 14:03:15: STOP_SERVER received, server token: 957a6311-3ec5-43b0-a993-b1613cb4edc5, passed token: 957a6311-3ec5-43b0-a993-b1613cb4edc5
+09/27/25 14:03:15: Socket received request to stop server.
+09/27/25 14:03:15: Dispatch Server: do_await_stop
+09/27/25 14:03:15: SERVER: destructor for server bound to port 59915
